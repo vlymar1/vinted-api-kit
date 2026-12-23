@@ -15,6 +15,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+
+## [1.3.2] - 2026-12-23
+
+### Fixed
+
 - Catalog search no longer drops the `language_book_ids[]`, `video_game_platform_ids[]`, `video_game_rating_ids[]`, `brand_collection_ids[]`, `internal_memory_capacity_ids[]` and `sim_lock_ids[]` filters from the URL
 
 ## [1.3.1] - 2026-10-21
@@ -132,7 +137,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - CI/CD pipeline with GitHub Actions
 - 80%+ test coverage
 
-[Unreleased]: https://github.com/vlymar1/vinted-api-kit/compare/v1.3.1...HEAD
+[Unreleased]: https://github.com/vlymar1/vinted-api-kit/compare/v1.3.2...HEAD
+[1.3.2]: https://github.com/vlymar1/vinted-api-kit/compare/v1.3.1...v1.3.2
 [1.3.1]: https://github.com/vlymar1/vinted-api-kit/compare/v1.3.0...v1.3.1
 [1.3.0]: https://github.com/vlymar1/vinted-api-kit/compare/v1.2.0...v1.3.0
 [1.2.0]: https://github.com/vlymar1/vinted-api-kit/compare/v1.1.1...v1.2.0
