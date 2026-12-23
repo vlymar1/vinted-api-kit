@@ -15,6 +15,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- Catalog search no longer drops the `language_book_ids[]`, `video_game_platform_ids[]`, `video_game_rating_ids[]`, `brand_collection_ids[]`, `internal_memory_capacity_ids[]` and `sim_lock_ids[]` filters from the URL
 
 ## [1.3.1] - 2026-10-21
 

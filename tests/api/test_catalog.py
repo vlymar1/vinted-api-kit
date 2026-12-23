@@ -128,6 +128,9 @@ def test_build_params_maps_filters_to_attribute_ids():
             "https://www.vinted.sk/catalog?catalog[]=5&size_ids[]=206&size_ids[]=207"
             "&brand_ids[]=53&brand_ids[]=7&status_ids[]=6&status_ids[]=1&color_ids[]=1"
             "&patterns_ids[]=119&material_ids[]=122&price_from=5&price_to=550&currency=EUR"
+            "&language_book_ids[]=6444&video_game_platform_ids[]=8575"
+            "&video_game_rating_ids[]=175&brand_collection_ids[]=2"
+            "&internal_memory_capacity_ids[]=8375&sim_lock_ids[]=1312"
             "&country_ids[]=1&city_ids[]=2&disposal[]=1&order=newest_first"
         ),
         per_page=96,
@@ -142,6 +145,12 @@ def test_build_params_maps_filters_to_attribute_ids():
         "attribute_ids[color]": "1",
         "attribute_ids[patterns]": "119",
         "attribute_ids[material]": "122",
+        "attribute_ids[language_book]": "6444",
+        "attribute_ids[video_game_platform]": "8575",
+        "attribute_ids[video_game_rating]": "175",
+        "attribute_ids[brand_collection]": "2",
+        "attribute_ids[internal_memory_capacity]": "8375",
+        "attribute_ids[sim_lock]": "1312",
         "price_from": "5",
         "price_to": "550",
         "currency": "EUR",
