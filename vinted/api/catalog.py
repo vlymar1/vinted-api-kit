@@ -110,6 +110,20 @@ class CatalogAPI(BaseAPI):
             "attribute_ids[material]": self._join_values(query_params, "material_ids[]"),
             "attribute_ids[status]": ",".join(status_ids),
             "attribute_ids[patterns]": self._join_values(query_params, "patterns_ids[]"),
+            "attribute_ids[language_book]": self._join_values(query_params, "language_book_ids[]"),
+            "attribute_ids[video_game_platform]": self._join_values(
+                query_params, "video_game_platform_ids[]"
+            ),
+            "attribute_ids[video_game_rating]": self._join_values(
+                query_params, "video_game_rating_ids[]"
+            ),
+            "attribute_ids[brand_collection]": self._join_values(
+                query_params, "brand_collection_ids[]"
+            ),
+            "attribute_ids[internal_memory_capacity]": self._join_values(
+                query_params, "internal_memory_capacity_ids[]"
+            ),
+            "attribute_ids[sim_lock]": self._join_values(query_params, "sim_lock_ids[]"),
             "currency": self._join_values(query_params, "currency"),
             "price_to": self._join_values(query_params, "price_to"),
             "price_from": self._join_values(query_params, "price_from"),
